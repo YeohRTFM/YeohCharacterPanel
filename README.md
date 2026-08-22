@@ -1,6 +1,6 @@
 ## YeohCharacterPanel
 
-**YeohCharacterPanel** est un addon ultra-léger pour World of Warcraft (Retail) qui améliore l'interface standard du personnage (`C`) en y affichant le niveau d'objet (ilvl) et la rareté sur chaque emplacement d'équipement.
+- **YeohCharacterPanel** est un addon ultra-léger pour World of Warcraft (Retail) qui améliore l'interface standard du personnage (`C`) en y affichant le niveau d'objet (ilvl) et la rareté sur chaque emplacement d'équipement.
 ---
 
 ## 🌟 Fonctionnalités
@@ -17,9 +17,3 @@
 2. Placez le dossier `YeohCharacterPanel` dans votre répertoire d'addons :
    ```text
    World of Warcraft\_retail_\Interface\AddOns\
----
-
-## 🛠️ Documentation Technique & Guide de Maintenabilité
-
-- **Optimisation événementielle :** Utilisation des événements `PLAYER_EQUIPMENT_CHANGED` et `PLAYER_ENTERING_WORLD` associés à un hook `OnShow` sur la fiche de personnage (`CharacterFrame`).
-- **Création paresseuse (*Lazy Instantiation*) :** Les composants texte `FontString` ne sont créés qu'une seule fois par emplacement au moment du besoin.
