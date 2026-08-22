@@ -1,0 +1,6 @@
+## Interface: 120100
+## Title: YeohCharacterPanel
+## Notes: Affiche l'ilvl et la rareté sur la fiche de personnage (C).
+## Author: Yeoh
+
+YeohCharacterPanel.lua
